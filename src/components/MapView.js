@@ -65,7 +65,7 @@ export default function MapView({ movements, mode }) {
           radius: 120000,
           color: cat.color,
           fillColor: cat.color,
-          fillOpacity: 0.12,
+          fillOpacity: 0.35,
           weight: 0,
         }).addTo(map)
         layersRef.current.heat.push(circle)
