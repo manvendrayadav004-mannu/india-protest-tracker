@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "title": "Punjab Farmers Agitation (MSP Demand)",
+    "category": "Farmers",
+    "state": "Punjab",
+    "location": "Shambhu & Khanauri Border Points",
+    "lat": 30.35,
+    "lng": 76.78,
+    "startDate": "February 2024",
+    "status": "Ongoing",
+    "summary": "Farmers, led by Samyukta Kisan Morcha (Non-Political) and Kisan Mazdoor Morcha, resumed their march to Delhi demanding a legal guarantee for Minimum Support Price (MSP) for crops. The protest has involved sustained demonstrations at Punjab–Haryana border points since February 2024.",
+    "demands": [
+      "Legal guarantee for MSP on all crops",
+      "Debt waiver for farmers",
+      "Justice for 2021 Lakhimpur Kheri violence victims",
+      "Implementation of Swaminathan Commission report",
+      "Pensions for farmers and agricultural workers"
+    ],
+    "organizations": ["Samyukta Kisan Morcha (Non-Political)", "Kisan Mazdoor Morcha"],
+    "stakeholders": ["Farming communities", "Central Government", "Punjab Government", "Haryana Government", "Agricultural trade bodies"],
+    "timeline": [
+      { "date": "February 2024", "event": "Farmers announce Delhi Chalo march; blocked at Shambhu & Khanauri border points by security forces." },
+      { "date": "March 2024", "event": "Hunger strike by protest leader Jagjit Singh Dallewal draws national attention." },
+      { "date": "June 2024", "event": "Talks between farmer unions and government resume but remain inconclusive." },
+      { "date": "December 2024", "event": "Dallewal's fast-unto-death intensifies; Supreme Court takes suo motu cognizance of his health." },
+      { "date": "February 2025", "event": "Protesters mark one year of agitation at border points with renewed demonstrations." }
+    ],
+    "sources": [
+      { "title": "The Hindu", "url": "https://www.thehindu.com/topic/farmer-protests/" },
+      { "title": "Indian Express", "url": "https://indianexpress.com/section/india/farmers-protest/" },
+      { "title": "Tribune India", "url": "https://www.tribuneindia.com" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "NEET-UG Controversy Protests",
+    "category": "Students",
+    "state": "Pan-India",
+    "location": "Delhi, Patna, Mumbai, Kolkata and others",
+    "lat": 28.61,
+    "lng": 77.21,
+    "startDate": "June 2024",
+    "status": "Subsided",
+    "summary": "Widespread student protests erupted following allegations of paper leaks and irregularities in the NEET-UG 2024 medical entrance examination. Demonstrations took place in multiple cities demanding re-examination and accountability from the National Testing Agency.",
+    "demands": [
+      "Cancel and re-conduct NEET-UG 2024",
+      "CBI inquiry into paper leak",
+      "Overhaul of the National Testing Agency (NTA)",
+      "Strict anti-cheating legislation",
+      "Transparency in exam administration"
+    ],
+    "organizations": ["NSUI", "ABVP", "SFI", "Independent student groups across universities"],
+    "stakeholders": ["Medical aspirants", "NTA", "Ministry of Education", "Supreme Court of India", "State governments"],
+    "timeline": [
+      { "date": "June 2024", "event": "NEET-UG results announced; allegations of paper leak and grace marks irregularities surface." },
+      { "date": "June 2024", "event": "Protests begin in Delhi, Patna, Mumbai, Kolkata and dozens of other cities." },
+      { "date": "July 2024", "event": "Supreme Court hears petitions; declines to order full re-test but directs NTA review." },
+      { "date": "August 2024", "event": "Government restructures NTA leadership and announces reforms; protests gradually subside." }
+    ],
+    "sources": [
+      { "title": "NDTV", "url": "https://www.ndtv.com/education/neet-controversy" },
+      { "title": "The Wire", "url": "https://thewire.in" },
+      { "title": "The Hindu", "url": "https://www.thehindu.com" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Manipur Ethnic Violence & Civil Protests",
+    "category": "Civil Liberties",
+    "state": "Manipur",
+    "location": "Imphal Valley and hill districts",
+    "lat": 24.66,
+    "lng": 93.91,
+    "startDate": "May 2023",
+    "status": "Ongoing",
+    "summary": "Ethnic conflict between the Meitei and Kuki-Zo communities in Manipur has led to sustained civil unrest, large-scale displacement, and continuous protests by both communities demanding protection, accountability, and political resolution from state and central governments.",
+    "demands": [
+      "Restoration of peace and normalcy",
+      "Accountability for violence perpetrators",
+      "Separate administration for hill districts (Kuki-Zo demand)",
+      "Withdrawal of Scheduled Tribe status petition for Meiteis"
+    ],
+    "organizations": ["COCOMI", "Indigenous Tribal Leaders Forum (ITLF)", "Meira Paibi", "Kuki-Zo civil society bodies", "United Naga Council"],
+    "stakeholders": ["Meitei community", "Kuki-Zo community", "Naga community", "Manipur State Government", "Central Government", "Armed forces"],
+    "timeline": [
+      { "date": "May 2023", "event": "Violence erupts following a Tribal Solidarity March; dozens killed, thousands displaced across hill and valley districts." },
+      { "date": "July 2023", "event": "Viral video of assault on Kuki-Zo women triggers nationwide protests and parliamentary debate." },
+      { "date": "September 2023", "event": "Central government intensifies security deployment; curfews and internet shutdowns continue." },
+      { "date": "2024", "event": "Sporadic violence continues; peace talks between communities remain inconclusive." },
+      { "date": "Early 2025", "event": "Protests persist; humanitarian situation remains critical in conflict-affected areas." }
+    ],
+    "sources": [
+      { "title": "The Hindu", "url": "https://www.thehindu.com/news/national/manipur/" },
+      { "title": "Frontier Manipur", "url": "https://www.thefrontiermanipur.com" },
+      { "title": "Indian Express", "url": "https://indianexpress.com/about/manipur-violence/" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Waqf Amendment Act Protests",
+    "category": "Civil Liberties",
+    "state": "Pan-India",
+    "location": "Hyderabad, Kolkata, Lucknow, Mumbai and others",
+    "lat": 17.38,
+    "lng": 78.48,
+    "startDate": "August 2024",
+    "status": "Subsided",
+    "summary": "Protests by Muslim organizations and opposition parties followed Parliament passing the Waqf (Amendment) Act 2024. Critics argued the legislation would undermine the autonomy of Waqf boards and adversely affect Muslim community properties and endowments.",
+    "demands": [
+      "Repeal or rollback of the Waqf Amendment Act 2024",
+      "Consultations with Muslim community stakeholders before legislative changes",
+      "Supreme Court intervention and stay on implementation"
+    ],
+    "organizations": ["All India Muslim Personal Law Board", "Jamiat Ulema-e-Hind", "Various opposition parties", "Waqf Boards"],
+    "stakeholders": ["Muslim community organizations", "Waqf Boards across states", "Central Government", "Opposition parties", "Supreme Court of India"],
+    "timeline": [
+      { "date": "August 2024", "event": "Waqf Amendment Bill passed in Parliament amid opposition walkout and protests inside the house." },
+      { "date": "August–September 2024", "event": "Demonstrations held in Hyderabad, Kolkata, Lucknow, Mumbai and other cities." },
+      { "date": "October 2024", "event": "Supreme Court agrees to hear petitions challenging the constitutional validity of the Act." },
+      { "date": "2025", "event": "Legal challenges ongoing before the Supreme Court; street-level protests largely subsided." }
+    ],
+    "sources": [
+      { "title": "The Hindu", "url": "https://www.thehindu.com" },
+      { "title": "Indian Express", "url": "https://indianexpress.com" },
+      { "title": "NDTV", "url": "https://www.ndtv.com" }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Jharkhand Adivasi Land Rights Agitation",
+    "category": "Indigenous / Tribal",
+    "state": "Jharkhand",
+    "location": "Ranchi and tribal belt districts",
+    "lat": 23.34,
+    "lng": 85.31,
+    "startDate": "January 2025",
+    "status": "Active",
+    "summary": "Tribal communities and civil society organizations in Jharkhand have mobilized against proposed amendments to land laws, arguing they would weaken protections under the Chota Nagpur Tenancy Act and Santhal Parganas Tenancy Act and risk large-scale Adivasi displacement.",
+    "demands": [
+      "Withdraw proposed CNT and SPT Act amendments",
+      "Strengthen existing land rights protections for Adivasi communities",
+      "Mandatory prior consent for land acquisition in scheduled tribal areas",
+      "Transparency in mining lease allocations"
+    ],
+    "organizations": ["Jharkhand Janadhikar Mahasabha", "Various Adivasi organizations", "Church-affiliated civil society bodies"],
+    "stakeholders": ["Tribal communities", "Jharkhand State Government", "Mining corporations", "Central Government", "Gram Sabhas"],
+    "timeline": [
+      { "date": "January 2025", "event": "Large rally held in Ranchi protesting proposed changes to tribal land laws." },
+      { "date": "February 2025", "event": "Bandh called across tribal districts; significant participation reported from multiple districts." },
+      { "date": "March 2025", "event": "Government announces a review committee; agitation continues pending concrete action." }
+    ],
+    "sources": [
+      { "title": "Hindustan Times", "url": "https://www.hindustantimes.com" },
+      { "title": "Down to Earth", "url": "https://www.downtoearth.org.in" },
+      { "title": "The Wire", "url": "https://thewire.in" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Bihar Teacher Recruitment Agitation",
+    "category": "Governance",
+    "state": "Bihar",
+    "location": "Patna",
+    "lat": 25.59,
+    "lng": 85.13,
+    "startDate": "October 2024",
+    "status": "Active",
+    "summary": "Candidates who cleared the Bihar Teacher Eligibility Test and related examinations have been protesting persistent delays in appointment letters and alleged irregularities in the recruitment process managed by the Bihar Education Department.",
+    "demands": [
+      "Immediate issuance of appointment letters to eligible candidates",
+      "Transparent and public merit list publication",
+      "Independent inquiry into reported recruitment irregularities"
+    ],
+    "organizations": ["BTET Candidates Associations", "Opposition-aligned student bodies", "Teacher candidate unions"],
+    "stakeholders": ["Teacher candidates", "Bihar State Government", "Bihar School Examination Board", "Bihar Education Department"],
+    "timeline": [
+      { "date": "October 2024", "event": "Candidates gather at Gandhi Maidan, Patna, demanding release of appointment letters." },
+      { "date": "November 2024", "event": "Lathicharge reported on protesters; incident sparks further public outrage." },
+      { "date": "December 2024–2025", "event": "Sustained sit-ins continue; partial appointments announced but core demands remain unmet." }
+    ],
+    "sources": [
+      { "title": "Hindustan Times", "url": "https://www.hindustantimes.com" },
+      { "title": "NDTV", "url": "https://www.ndtv.com" },
+      { "title": "Times of India", "url": "https://timesofindia.indiatimes.com" }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Kerala Health Workers' Strike",
+    "category": "Health",
+    "state": "Kerala",
+    "location": "Thiruvananthapuram and statewide public hospitals",
+    "lat": 8.52,
+    "lng": 76.93,
+    "startDate": "March 2025",
+    "status": "Resolved",
+    "summary": "Government health workers in Kerala went on indefinite strike demanding regularization of contract employees, revision of pay scales, and improved working conditions across public hospitals and primary health centres. Outpatient services were disrupted before an agreement was reached.",
+    "demands": [
+      "Regularize all contract health workers",
+      "Pay scale revision aligned with Eleventh Pay Commission recommendations",
+      "Improved staffing norms in Primary Health Centres",
+      "Resolution of service anomalies for senior staff"
+    ],
+    "organizations": ["Kerala Government Health Service Employees Association", "Kerala Medical Officers Association", "Nursing and paramedical unions"],
+    "stakeholders": ["Contract and permanent health workers", "Kerala State Government", "Health Department", "Patients and the general public"],
+    "timeline": [
+      { "date": "March 2025", "event": "Strike commences; outpatient services disrupted across government hospitals statewide." },
+      { "date": "March 2025", "event": "Government convenes emergency talks with union representatives." },
+      { "date": "April 2025", "event": "Partial agreement reached on key demands; strike called off pending full government implementation." }
+    ],
+    "sources": [
+      { "title": "The Hindu", "url": "https://www.thehindu.com/news/national/kerala/" },
+      { "title": "Mathrubhumi", "url": "https://english.mathrubhumi.com" }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Anti-Lateral Entry Protests (UPSC)",
+    "category": "Reservation",
+    "state": "Pan-India",
+    "location": "Delhi and multiple cities",
+    "lat": 28.63,
+    "lng": 77.22,
+    "startDate": "August 2024",
+    "status": "Subsided",
+    "summary": "Opposition parties, OBC and SC/ST organizations launched protests against the Centre's advertisement for lateral entry recruitment to joint secretary-level IAS posts through UPSC, arguing it bypasses constitutionally mandated reservation provisions for marginalized communities in government service.",
+    "demands": [
+      "Cancel the lateral entry recruitment advertisement",
+      "Ensure reservations apply to all government appointments including lateral entry",
+      "Parliamentary debate and legislative clarity on lateral entry policy"
+    ],
+    "organizations": ["Indian National Congress", "Samajwadi Party", "Bahujan Samaj Party", "OBC, SC and ST community organizations"],
+    "stakeholders": ["OBC, SC and ST communities", "UPSC", "Central Government", "Opposition parties", "Civil services aspirants"],
+    "timeline": [
+      { "date": "August 2024", "event": "UPSC advertises 45 lateral entry posts at joint secretary level; immediate political and social backlash." },
+      { "date": "August 2024", "event": "Government withdraws the advertisement amid sustained pressure; protests largely subside." }
+    ],
+    "sources": [
+      { "title": "Indian Express", "url": "https://indianexpress.com" },
+      { "title": "The Hindu", "url": "https://www.thehindu.com" },
+      { "title": "NDTV", "url": "https://www.ndtv.com" }
+    ]
+  }
+]
